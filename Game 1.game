@@ -1,0 +1,158 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>Black</key>
+	<string>Computer</string>
+	<key>BlackType</key>
+	<string>program</string>
+	<key>City</key>
+	<string>?</string>
+	<key>Country</key>
+	<string>?</string>
+	<key>Event</key>
+	<string>Casual Game</string>
+	<key>Holding</key>
+	<string>[QBBNNRRPPP] [QBBNNRRPPPPPPP]</string>
+	<key>MBCAlternateVoice</key>
+	<string>com.apple.speech.synthesis.voice.Victoria</string>
+	<key>MBCBoardAngle</key>
+	<real>60</real>
+	<key>MBCBoardSpin</key>
+	<real>180</real>
+	<key>MBCBoardStyle</key>
+	<string>Wood</string>
+	<key>MBCListenForMoves</key>
+	<true/>
+	<key>MBCMinSearchTime</key>
+	<real>12</real>
+	<key>MBCPieceStyle</key>
+	<string>Wood</string>
+	<key>MBCSearchTime</key>
+	<real>12</real>
+	<key>MBCShowGameLog</key>
+	<true/>
+	<key>MBCSpeakHumanMoves</key>
+	<false/>
+	<key>MBCSpeakMoves</key>
+	<true/>
+	<key>Moves</key>
+	<string>e2e3
+e7e5
+f2f4
+e5f4
+e3f4
+g8f6
+g1e2
+f8e7
+a2a3
+d7d5
+d2d3
+e8g8
+a3a4
+b8c6
+c2c3
+d5d4
+c1d2
+f6g4
+g2g3
+d8d5
+h1g1
+g4h2
+c3d4
+c6d4
+e2d4
+d5d4
+g1g2
+h2f1
+e1f1
+c8h3
+d2c3
+d4e3
+d1d2
+e3g3
+f1g1
+h3g2
+d2g2
+g3g2
+g1g2
+f8d8
+d3d4
+e7f6
+d4d5
+f6e7
+b1d2
+d8d5
+d2e4
+a8d8
+a1g1
+d5d1
+g2h2
+d1g1
+h2g1
+f7f5
+e4g3
+g8f7
+g1f2
+e7f6
+c3f6
+f7f6
+f2e3
+d8d1
+g3e2
+d1b1
+e2c3
+b1b2
+c3d5
+f6f7
+d5c7
+h7h5
+c7b5
+b2b5
+a4b5
+f7e6
+e3f3
+e6d5
+f3e3
+d5c5
+e3d3
+c5b5
+d3d4
+h5h4
+d4e5
+h4h3
+e5d4
+h3h2
+d4c3
+h2h1q
+c3d3
+h1f3
+d3d2
+b5c4
+d2e1
+b7b5
+e1d2
+f3f2
+d2c1
+c4b3
+c1d1
+b3c3
+d1c1
+f2e1
+</string>
+	<key>Position</key>
+	<string>8/p5p1/8/1p3p2/5P2/2k5/8/2K1q3 w - - 8 52</string>
+	<key>Result</key>
+	<string>0-1</string>
+	<key>StartDate</key>
+	<string>2025.08.13</string>
+	<key>StartTime</key>
+	<string>12:27:06</string>
+	<key>Variant</key>
+	<string>normal</string>
+	<key>White</key>
+	<string>Sayed Amir Sumro</string>
+	<key>WhiteType</key>
+	<string>human</string>
+</dict>
+</plist>
